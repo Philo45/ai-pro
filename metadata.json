@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Gemini Chat Assistant Pro",
+  "description": "A high-performance, aesthetically pleasing chat assistant powered by Gemini 3 Flash and Live API, featuring real-time text, voice, and vision capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
